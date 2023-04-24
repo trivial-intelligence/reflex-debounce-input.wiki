@@ -152,6 +152,6 @@ event - compiled client and server successfully in 308 ms (847 modules)
 
 ## Access the app on `http://localhost:8000`
 
+https://user-images.githubusercontent.com/1524005/233885636-24985c0f-42fb-4947-b5d5-6c9beead5b8c.mov
 
-https://user-images.githubusercontent.com/1524005/233885227-04a739c4-c90f-49f1-b26d-3bb0974ccf36.mov
 
